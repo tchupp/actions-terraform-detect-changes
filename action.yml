@@ -23,5 +23,5 @@ runs:
       id: detect
       with:
         included-paths: ${{ inputs.included-paths }}
-        included-extensions: "tf,lock.hcl"
+        included-extensions: "tf,lock.hcl,tfvars"
         if-these-paths-change-return-all-included-paths: ${{ inputs.if-these-paths-change-return-all-included-paths }}
